@@ -1,0 +1,38 @@
+# CMake build directory
+build/
+cmake_install.cmake
+CMakeCache.txt
+CMakeFiles/
+
+# Compiled binaries and object files
+*.o
+*.a
+*.so
+*.dylib
+*.exe
+app
+
+# IDE and editor files
+.vscode/
+.idea/
+*.swp
+*.swo
+*~
+.DS_Store
+
+# Python cache
+__pycache__/
+*.pyc
+*.pyo
+
+# Build output
+*.out
+*.log
+
+# OS specific
+.DS_Store
+Thumbs.db
+
+# Local test data or temporary files
+*.tmp
+*.bak
